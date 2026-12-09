@@ -7,4 +7,939 @@ X-WR-CALNAME:콥데이
 X-WR-TIMEZONE:Asia/Seoul
 REFRESH-INTERVAL;VALUE=DURATION:PT6H
 X-PUBLISHED-TTL:PT6H
+BEGIN:VEVENT
+UID:146e879f50ae15cf0a94b809ea7fdc34@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 다올투자증권 (잉글우드랩 외 1곳)
+DESCRIPTION:1) 다올투자증권 NDR : 2026.11.10 ~ 2026.11.11 2) 유안
+ 타증권 Corporate D\n참가 2곳:\n- 잉글우드랩 9:00 1) 다올투
+ 자증권 NDR : 2026.11.10 ~ 2026.11.11 2) 유안타증권 Corporate Day 
+ & NDR : 2026.11.13 3) UBS Asia Opportunity Corporate Day 2026 : 2026.11.1
+ 6 ~ 2026.11.17 4) 메리츠증권 NDR : 2026.11.20 5) 한국거래소 202
+ 6년 코스닥 글로벌 IR : 2026.11.24 ~ 2026.11.25 6) 한화투자증
+ 권 Corporate Day : 2026.11.27 7) NH투자증권 Corporate Day : 2026.11.
+ 27  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109900461\n- 코스
+ 메카코리아 9:00 1) 다올투자증권 NDR : 2026.11.10 ~ 2026.11.11 
+ 2) 유안타증권 Corporate Day & NDR : 2026.11.13 3) UBS Asia Opportuni
+ ty Corporate Day 2026 : 2026.11.16 ~ 2026.11.17 4) 메리츠증권 NDR : 
+ 2026.11.20 5) 한국거래소 2026년 코스닥 글로벌 IR : 2026.11.24
+  ~ 2026.11.25 6) 한화투자증권 Corporate Day : 2026.11.27 7) NH투
+ 자증권 Corporate Day : 2026.11.27  https://dart.fss.or.kr/dsaf001/main
+ .do?rcpNo=20261109900454
+END:VEVENT
+BEGIN:VEVENT
+UID:b72c0d99ac4eb1efe00aea368046c169@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261110
+DTEND;VALUE=DATE:20261111
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 다이와증권 (산일전기)
+DESCRIPTION:참가 1곳:\n- 산일전기 09:00 One-on-One Meeting 및 Smal
+ l Group Meeting  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800
+ 751
+END:VEVENT
+BEGIN:VEVENT
+UID:a0eca6beb1716b50a7059446c2bef20a@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261111
+DTEND;VALUE=DATE:20261112
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 유안타증권 (iM금융지주 외 1곳)
+DESCRIPTION:유안타증권 2026 하반기 Corporate Day\n참가 2곳:\n- 
+ iM금융지주  One-on-One 미팅 또는 소규모 그룹 미팅  https:/
+ /dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800146\n- 현대건설 15:3
+ 0 대면미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=202611098004
+ 06
+END:VEVENT
+BEGIN:VEVENT
+UID:6d4629659b5f24a67ae3f59b18161e95@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · Daiwa증권 (하나금융지주)
+DESCRIPTION:Daiwa 증권 주관 Daiwa Investment Conference HK\n참가 1
+ 곳:\n- 하나금융지주  일대일 또는 그룹 면담  https://dart.
+ fss.or.kr/dsaf001/main.do?rcpNo=20261110800419
+END:VEVENT
+BEGIN:VEVENT
+UID:71a08ebb8e3e51089d174455846c2024@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · Macquarie증권 (NAVER)
+DESCRIPTION:11월 컨퍼런스\n참가 1곳:\n- NAVER  대면 미팅 실
+ 시  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261102800774
+END:VEVENT
+BEGIN:VEVENT
+UID:46bcb2b0eaa12c29702972f101df62d4@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 맥쿼리증권 (스트라드비젼)
+DESCRIPTION:[MACQUARIE]KOREA TECH CONFERENCE 2026 전문가 세션\n참가
+  1곳:\n- 스트라드비젼 15:45 그룹 미팅  https://dart.fss.or.kr/
+ dsaf001/main.do?rcpNo=20261105900700
+END:VEVENT
+BEGIN:VEVENT
+UID:b1857872ec2eeea1125819720827251f@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 신영증권 (크래프톤)
+DESCRIPTION:NDR 및 Corporate Day\n참가 1곳:\n- 크래프톤 09:00 1:1 
+ 및 그룹미팅(대면미팅)  https://dart.fss.or.kr/dsaf001/main.do?rc
+ pNo=20261030800865
+END:VEVENT
+BEGIN:VEVENT
+UID:125224bc123190524021e2db9b17a008@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261112
+DTEND;VALUE=DATE:20261113
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 유안타증권 (현대글로비스)
+DESCRIPTION:유안타증권 2026 하반기 Corporate Day\n참가 1곳:\n- 
+ 현대글로비스 15:30 소규모 그룹 미팅  https://dart.fss.or.kr/
+ dsaf001/main.do?rcpNo=20261106800241
+END:VEVENT
+BEGIN:VEVENT
+UID:7b772f3aa0abccbc8244619c3ed0a404@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 맥쿼리증권 (한미반도체)
+DESCRIPTION:Macquarie Korea Tech Conference 2026\n참가 1곳:\n- 한미
+ 반도체 14:30 그룹 미팅  https://dart.fss.or.kr/dsaf001/main.do?rcp
+ No=20261111800075
+END:VEVENT
+BEGIN:VEVENT
+UID:a23a4f93648443d32b4465fd23abec6a@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261113
+DTEND;VALUE=DATE:20261114
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 유안타증권 (LG씨엔에스)
+DESCRIPTION:유안타증권 Corporate Day\n참가 1곳:\n- LG씨엔에스 
+ 15:30 Group Meeting  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026111
+ 1800722
+END:VEVENT
+BEGIN:VEVENT
+UID:b4d6c2ca0573ba28843b7d60f414968c@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · JPMorgan증권 (삼성물산 외 2곳)
+DESCRIPTION:JP Morgan APAC Technology\, Innovation and Growth Conference\n
+ 참가 3곳:\n- 삼성물산  투자자 면담(One-on-one 미팅 등)  ht
+ tps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261026800711\n- 삼성에스
+ 디에스 09:00 One-on-One 및 소규모 그룹 미팅  https://dart.fss.
+ or.kr/dsaf001/main.do?rcpNo=20261027800450\n- 티씨케이 09:00 JP Morga
+ n APAC Technology\, Innovation and Growth Conference 참석  https://dart
+ .fss.or.kr/dsaf001/main.do?rcpNo=20261109900415
+END:VEVENT
+BEGIN:VEVENT
+UID:82eeb8c2dd85a9b160f031fd372febfc@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · Jefferies증권 (에스케이바이오팜)
+DESCRIPTION:2026 Jefferies Global Healthcare Conference in London 및 UBS 
+ \n참가 1곳:\n- 에스케이바이오팜  One-on-One 미팅  https://da
+ rt.fss.or.kr/dsaf001/main.do?rcpNo=20261113800988
+END:VEVENT
+BEGIN:VEVENT
+UID:7b05aade4e4b7cc5d50b8a1d0fc65598@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 유안타증권 (JB금융지주)
+DESCRIPTION:유안타증권 주관 '2026 하반기 Corporate Day\n참가 1
+ 곳:\n- JB금융지주 13:30 One-on-One 및 소그룹 미팅  https://dar
+ t.fss.or.kr/dsaf001/main.do?rcpNo=20261112800732
+END:VEVENT
+BEGIN:VEVENT
+UID:82b826e81376955de010826e20560562@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261116
+DTEND;VALUE=DATE:20261117
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 제이피모간증권 (펄어비스)
+DESCRIPTION:1. J.P. Morgan APAC Technology\, Innovation and Growth Confer\
+ n참가 1곳:\n- 펄어비스 09:00 1:1 및 그룹 미팅  https://dart.f
+ ss.or.kr/dsaf001/main.do?rcpNo=20261106900684
+END:VEVENT
+BEGIN:VEVENT
+UID:4982b678c51b16a07746e8a96bff8be9@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · Morgan증권 (피에스케이홀딩스)
+DESCRIPTION:J.P. Morgan APAC Technology\,Innovation and Growth Conference\
+ n참가 1곳:\n- 피에스케이홀딩스 09:00 J.P. Morgan APAC Technolo
+ gy\,Innovation and Growth Conference 2026 참석  https://dart.fss.or.kr/
+ dsaf001/main.do?rcpNo=20261116900099
+END:VEVENT
+BEGIN:VEVENT
+UID:c9fb51e386f7c009b244859a2bf84b90@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · UBS증권 (신한지주 외 1곳)
+DESCRIPTION:UBS증권 주관 'UBS Asia Opportunity Corporate Day 2026\n참
+ 가 2곳:\n- 신한지주  1:1 또는 그룹 미팅  https://dart.fss.or.
+ kr/dsaf001/main.do?rcpNo=20261111800461\n- 아모레퍼시픽 10:00 1:1\,
+  그룹미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026111280031
+ 7
+END:VEVENT
+BEGIN:VEVENT
+UID:ae0eef7e584a513d773c24ebb389d452@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · iM증권 (와이지엔터테인먼트)
+DESCRIPTION:국내외 NDR\, 컨퍼런스 및 Corporate Day\n참가 1곳:\n
+ - 와이지엔터테인먼트 09:00 One-on-One 및 Group Meeting  https:/
+ /dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109900271
+END:VEVENT
+BEGIN:VEVENT
+UID:9d1ba710d21e783bdd08f5e413e5a737@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 유안타증권 (에코프로에이치엔 외 3곳)
+DESCRIPTION:당사 경영 현황에 대한 이해증진 ('유안타증권 
+ 2026 하반기 Corporate Day' 참가)\n참가 4곳:\n- 에코프로에이
+ 치엔 13:30 유안타증권 '2026 하반기 Corporate Day' 참가  https
+ ://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900736\n- 롯데웰푸드
+  14:30 대면미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026111
+ 7800182\n- 에코프로비엠 14:30 Group Meeting  https://dart.fss.or.kr
+ /dsaf001/main.do?rcpNo=20261116902127\n- GS건설 15:30 Group Meeting  ht
+ tps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261110800165
+END:VEVENT
+BEGIN:VEVENT
+UID:86a6c9c7f1b96b952dbf39f65088503f@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 한국투자증권 (JB금융지주 외 3곳)
+DESCRIPTION:한국투자증권 주관 '2026 Corporate Day\n참가 4곳:\n-
+  JB금융지주 13:00 One-on-One 및 소그룹 미팅  https://dart.fss.o
+ r.kr/dsaf001/main.do?rcpNo=20261112800723\n- 씨에스윈드 13:00 그룹
+  미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800148\n- 
+ 네패스 15:00 한국투자증권 주관 Corporate Day 참가  https://d
+ art.fss.or.kr/dsaf001/main.do?rcpNo=20261116902476\n- 한미약품 15:00 
+ 그룹 대면 미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=202611
+ 16802490
+END:VEVENT
+BEGIN:VEVENT
+UID:4ed4e7778bb8658a421716157fe51bf4@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261117
+DTEND;VALUE=DATE:20261118
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 현대차증권 (카카오게임즈)
+DESCRIPTION:현대차증권 NDR - 일시: 11/17(화)~18(수) NH투자증
+ 권 Corporate Day - 일시: 11\n참가 1곳:\n- 카카오게임즈 09:00 
+ 1-on-1 미팅\, 그룹미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpN
+ o=20261105900650
+END:VEVENT
+BEGIN:VEVENT
+UID:c49ec8df361498c58d0a5eb1069dcf20@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · KB증권 (녹십자웰빙)
+DESCRIPTION:2026년 하반기 <KB-SmallCap Corporate Day>\n참가 1곳:\n-
+  녹십자웰빙 16:00 2026년 하반기 <KB-SmallCap Corporate Day> 참
+ 가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900222
+END:VEVENT
+BEGIN:VEVENT
+UID:5aa90cdc15ceeea95082a76631011e39@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · Morgan증권 (피에스케이)
+DESCRIPTION:J.P. Morgan APAC Technology\,Innovation and Growth Conference\
+ n참가 1곳:\n- 피에스케이 09:00 J.P. Morgan APAC Technology\,Innov
+ ation and Growth Conference 2026 참석  https://dart.fss.or.kr/dsaf001/m
+ ain.do?rcpNo=20261116900795
+END:VEVENT
+BEGIN:VEVENT
+UID:104187372a351e0cc5acf1cbce9d3999@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · ganStanley증권 (신한지주 외 4곳)
+DESCRIPTION:Morgan Stanley 증권 주관 'Twenty-Fifth Annaul Asia Pacific
+  Summi\n참가 5곳:\n- 신한지주  1:1 또는 그룹 미팅  https://d
+ art.fss.or.kr/dsaf001/main.do?rcpNo=20261111800522\n- 우리금융지주 
+  One-on-One 미팅 또는 소규모 그룹 미팅  https://dart.fss.or.kr
+ /dsaf001/main.do?rcpNo=20261113801383\n- 하나금융지주  일대일 
+ 또는 그룹 면담  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=202611
+ 13801137\n- 삼성에스디에스 09:00 One-on-One 및 소규모 그룹 
+ 미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261027800455\n- 
+ 아모레퍼시픽 09:30 1:1\, 그룹미팅  https://dart.fss.or.kr/dsaf0
+ 01/main.do?rcpNo=20261112800321
+END:VEVENT
+BEGIN:VEVENT
+UID:ca771682390f65ebbc64aa5e8183ad14@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 모건스탠리증권 (신세계)
+DESCRIPTION:Morgan Stanley Asia Pacific Summit\n참가 1곳:\n- 신세계 
+  Morgan Stanley Asia Pacific Summit 참석  https://dart.fss.or.kr/dsaf00
+ 1/main.do?rcpNo=20261117800419
+END:VEVENT
+BEGIN:VEVENT
+UID:34fa001e5617df384f47bf88d5e8b0f0@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 유안타증권 (IPARK현대산업개발)
+DESCRIPTION:유안타증권 Corporate Day\n참가 1곳:\n- IPARK현대산
+ 업개발 15:30 대면미팅\, Q&A  https://dart.fss.or.kr/dsaf001/main.d
+ o?rcpNo=20261117800127
+END:VEVENT
+BEGIN:VEVENT
+UID:ef6967feb95ee834073d41303a51c5d8@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261118
+DTEND;VALUE=DATE:20261119
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 한국투자증권 (iM금융지주 외 6곳)
+DESCRIPTION:한국투자증권 주관 "2026 한국투자증권 Corp Day\n
+ 참가 7곳:\n- iM금융지주  One-on-One 미팅 또는 소규모 그룹
+  미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261116800956\n- 
+ 미래에셋증권  그룹 미팅  https://dart.fss.or.kr/dsaf001/main.do
+ ?rcpNo=20261113800756\n- 지니언스 13:00 한국투자증권 2026 Corpo
+ rate Day 참가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261111900
+ 231\n- NH투자증권 14:00 그룹 미팅  https://dart.fss.or.kr/dsaf001
+ /main.do?rcpNo=20261113801608\n- 현대제철 14:00 소규모 그룹 미
+ 팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800716\n- RFHIC
+  15:00 대면미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026111
+ 6901240\n- RF머트리얼즈 15:00 대면미팅  https://dart.fss.or.kr/d
+ saf001/main.do?rcpNo=20261116901697
+END:VEVENT
+BEGIN:VEVENT
+UID:1d0836f0df5cc4afab5b28b7c63d4e86@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · KB증권 (매드업)
+DESCRIPTION:2026 하반기 KB Smallcap Corporate Day 참여 (온라인 IR)
+ \n참가 1곳:\n- 매드업 16:00 2026 하반기 KB Smallcap Corporate Da
+ y 참여 (온라인 IR)  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=202
+ 61118900085
+END:VEVENT
+BEGIN:VEVENT
+UID:81c2d7a6ccd28626e6d443c34bc0ea3a@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · NH투자증권 (현대모비스)
+DESCRIPTION:NH투자증권 Corporate Day\n참가 1곳:\n- 현대모비스 
+ 16:00 투자자 미팅(소그룹 미팅)  https://dart.fss.or.kr/dsaf001/
+ main.do?rcpNo=20261118800300
+END:VEVENT
+BEGIN:VEVENT
+UID:d2c24d2b9cade43b74a64211baba0165@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · SK증권 (서진시스템)
+DESCRIPTION:SK증권 2026년 Corporate Day\n참가 1곳:\n- 서진시스
+ 템 16:00 대면미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026
+ 1118900145
+END:VEVENT
+BEGIN:VEVENT
+UID:03d398b8f8d543b3c558fad7d273ffd6@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 신영증권 (쎄크)
+DESCRIPTION:신영증권 Corp day 행사\n참가 1곳:\n- 쎄크 14:20 신
+ 영증권 Corp day 행사  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2
+ 0261112900812
+END:VEVENT
+BEGIN:VEVENT
+UID:c2434e639d6f60fa965234ab0d02fa01@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 유안타증권 (우진)
+DESCRIPTION:유안타증권 2026 하반기 Corporate Day\n참가 1곳:\n- 
+ 우진 15:30 대면미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2
+ 0261116800349
+END:VEVENT
+BEGIN:VEVENT
+UID:33a1c8694ffcb1a4ac5c40407a447987@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261119
+DTEND;VALUE=DATE:20261120
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 한국투자증권 (한화비전 외 1곳)
+DESCRIPTION:한국투자증권 Corporate Day\n참가 2곳:\n- 한화비전
+  14:00 그룹 미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=202611
+ 12800503\n- 현대모비스 14:00 투자자 미팅(소그룹 미팅)  htt
+ ps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118800292
+END:VEVENT
+BEGIN:VEVENT
+UID:02fe34d8a9800b524a53c65b6cfbf9bf@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · KB증권 (교촌에프앤비)
+DESCRIPTION:2026 하반기 KB SmallCap Corporate Day\n참가 1곳:\n- 교
+ 촌에프앤비 16:00 온라인 화상회의  https://dart.fss.or.kr/dsaf
+ 001/main.do?rcpNo=20261117800386
+END:VEVENT
+BEGIN:VEVENT
+UID:7dbcbfd3920432eb6f7f91d1f7d885ac@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · NH투자증권 (가온전선 외 1곳)
+DESCRIPTION:2026 NH투자증권 유망기업 Corporate Day\n참가 2곳:\n
+ - 가온전선 13:15 NH투자증권 Corporate Day 참가  https://dart.fs
+ s.or.kr/dsaf001/main.do?rcpNo=20261116800983\n- 현대건설 15:05 대면
+ 미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800423
+END:VEVENT
+BEGIN:VEVENT
+UID:9e0f0a004abfbe8a51662127e789b445@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · iM증권 (한미약품 외 1곳)
+DESCRIPTION:iM증권 Corporate Day\n참가 2곳:\n- 한미약품 09:30 그
+ 룹 대면 미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=202611168
+ 02492\n- 현대모비스 13:10 투자자 미팅(소그룹 미팅)  https:
+ //dart.fss.or.kr/dsaf001/main.do?rcpNo=20261119800372
+END:VEVENT
+BEGIN:VEVENT
+UID:8a4528ea722259cc506aebebc6e74fa4@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261120
+DTEND;VALUE=DATE:20261121
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 유안타증권 (한화비전 외 1곳)
+DESCRIPTION:유안타증권 주관 국내기관투자자 대상 2026년 
+ 하반기 Corporate Day 진행_ 3분기 실적 설명\n참가 2곳:\n- 
+ 한화비전 13:30 그룹 미팅  https://dart.fss.or.kr/dsaf001/main.do?
+ rcpNo=20261112800505\n- 코스맥스 14:30 대면미팅  https://dart.fss
+ .or.kr/dsaf001/main.do?rcpNo=20261119800347
+END:VEVENT
+BEGIN:VEVENT
+UID:28091d31fcbcd650087bd447df815921@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261123
+DTEND;VALUE=DATE:20261124
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 미래에셋증권 (유한양행)
+DESCRIPTION:미래를 보는 눈 Corporate Day\n참가 1곳:\n- 유한양
+ 행 14:30 1:1 미팅\, 그룹 미팅  https://dart.fss.or.kr/dsaf001/main
+ .do?rcpNo=20261120800691
+END:VEVENT
+BEGIN:VEVENT
+UID:a7a07e6b584eb0498ae468528c69bcee@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 미래에셋증권 (리가켐바이오 외 3곳)
+DESCRIPTION:국내외 Conference\, NDR\, Corporate Day 참가 1) 미래에
+ 셋증권 - 행사명: '글로벌 \n참가 4곳:\n- 리가켐바이오 09
+ :00 국내외 Conference\, NDR\, Corporate Day 참가 1) 미래에셋증
+ 권 - 행사명: '글로벌 헬스케어 처방전 Corporate Day' - 장
+ 소: 서울 - 일자: 2026-11-24 2) UBS - 행사명: 'UBS Asia Healthcare
+  Corporate Day' - 장소: 홍콩 - 일자: 2026-12-01 3) 한국투자증
+ 권 - 행사명: 홍콩 NDR - 장소: 홍콩 - 일자: 2026-12-02  https:
+ //dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900159\n- 클래시스 09:
+ 00 11/24~11/25 한국거래소 주관 2026 코스닥 글로벌 IR 참가 
+ 11/24 미래에셋증권 주관 헬스케어 Corporate Day 참가 11/26~1
+ 1/27 한국투자증권 주관 국내 NDR  https://dart.fss.or.kr/dsaf001
+ /main.do?rcpNo=20261120900339\n- 메디포스트 09:30 미래에셋증권
+  헬스케어 Corporate Day 참석  https://dart.fss.or.kr/dsaf001/main.d
+ o?rcpNo=20261118900099\n- 보로노이 13:30 미래에셋증권 주관 Co
+ rporate Day 참가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261120
+ 900936
+END:VEVENT
+BEGIN:VEVENT
+UID:387a540aa5ca4efde95a3ef68969b994@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261124
+DTEND;VALUE=DATE:20261125
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 삼성증권 (하나금융지주 외 1곳)
+DESCRIPTION:삼성증권 주관 "Samsung 2026 London Conference\n참가 2
+ 곳:\n- 하나금융지주  일대일 또는 그룹 면담  https://dart.
+ fss.or.kr/dsaf001/main.do?rcpNo=20261118800225\n- 현대건설 09:00 대
+ 면미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261109800430
+END:VEVENT
+BEGIN:VEVENT
+UID:f052aa0a6ddec071e040a48757c4a69d@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · DS투자증권 (선익시스템)
+DESCRIPTION:DS투자증권 Corp Day\n참가 1곳:\n- 선익시스템 15:40
+  소규모 그룹 미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20
+ 261120900314
+END:VEVENT
+BEGIN:VEVENT
+UID:f31212588a5b331a3718be68f8d1bc91@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · NH투자증권 (컴투스 외 4곳)
+DESCRIPTION:당사 경영 현황에 대한 이해증진 ('NH 유망기업 
+ Corporate Day' 참가)\n참가 5곳:\n- 컴투스 13:00 대면미팅  htt
+ ps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112900889\n- 감성코퍼
+ 레이션 13:15 NH Corporate Day 2026 참가  https://dart.fss.or.kr/dsaf
+ 001/main.do?rcpNo=20261120900468\n- 에이유브랜즈 13:15 NH Corporate
+  Day 2026 참가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026112090
+ 0526\n- 롯데웰푸드 15:05 대면미팅  https://dart.fss.or.kr/dsaf00
+ 1/main.do?rcpNo=20261125800154\n- 현대백화점 15:05 대면미팅  htt
+ ps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261118800187
+END:VEVENT
+BEGIN:VEVENT
+UID:6423fedc500ea29a8bd2f2bf63bef800@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261125
+DTEND;VALUE=DATE:20261126
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 대신증권 (싸이닉솔루션)
+DESCRIPTION:대신증권 Corporate Day\n참가 1곳:\n- 싸이닉솔루션
+  16:10 대신증권 Corporate Day 참가  https://dart.fss.or.kr/dsaf001/
+ main.do?rcpNo=20261124900347
+END:VEVENT
+BEGIN:VEVENT
+UID:386bc7c3c4282367b628db87da00b0ea@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · KB증권 (세나테크놀로지)
+DESCRIPTION:2026 하반기 KB SmallCap Corporate Day\n참가 1곳:\n- 세
+ 나테크놀로지 15:00 2026 하반기 KB SmallCap Corporate Day  https:
+ //dart.fss.or.kr/dsaf001/main.do?rcpNo=20261123900190
+END:VEVENT
+BEGIN:VEVENT
+UID:ac0f5eaad7c73504b514b4f86d909a7f@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · NH투자증권 (신한지주 외 2곳)
+DESCRIPTION:NH투자증권 주관 'NH Corporate Day 2026\n참가 3곳:\n- 
+ 신한지주  1:1 또는 그룹 미팅  https://dart.fss.or.kr/dsaf001/ma
+ in.do?rcpNo=20261124800724\n- 우리금융지주  One-on-One 미팅 또
+ 는 소규모 그룹 미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo
+ =20261123800471\n- LG유플러스 13:00 그룹 미팅  https://dart.fss.o
+ r.kr/dsaf001/main.do?rcpNo=20261123800371
+END:VEVENT
+BEGIN:VEVENT
+UID:71fd89be4c9340c9a02fa35aa334ae54@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 유안타증권 (한국콜마 외 2곳)
+DESCRIPTION:유안타증권 2026 하반기 corporate day\n참가 3곳:\n- 
+ 한국콜마 13:30 대면미팅  https://dart.fss.or.kr/dsaf001/main.do?r
+ cpNo=20261125800103\n- 현대제철 14:30 소규모 그룹 미팅  https:
+ //dart.fss.or.kr/dsaf001/main.do?rcpNo=20261112800718\n- 선익시스템 
+ 15:30 소규모 그룹 미팅  https://dart.fss.or.kr/dsaf001/main.do?rcp
+ No=20261120900317
+END:VEVENT
+BEGIN:VEVENT
+UID:df2eb0d438a0a42b5ab56f1bac9dd503@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261126
+DTEND;VALUE=DATE:20261127
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 한화투자증권 (코스맥스)
+DESCRIPTION:한화투자증권 주관 국내기관투자자 대상 화장
+ 품 Corporate Day 진행_3분기 실적 설명\n참가 1곳:\n- 코스맥
+ 스 13:10 대면미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026
+ 1125800562
+END:VEVENT
+BEGIN:VEVENT
+UID:262af81e3c19b5bde80afb4c9ca462f0@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · KB증권 (지투파워)
+DESCRIPTION:KB증권11/27 - Corporate Day 참가(Zoom) -NH투자증권 12/
+ 2 - Corporate \n참가 1곳:\n- 지투파워 16:00 KB증권11/27 - Corpor
+ ate Day 참가(Zoom) -NH투자증권 12/2 - Corporate Day 참가(여의
+ 도 파크원2) -한국투자증권 12/7 - Group Conference Call  https:/
+ /dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900217
+END:VEVENT
+BEGIN:VEVENT
+UID:46ee5ac6527a53ef8116f2aff03012e1@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · NH투자증권 (달바글로벌 외 3곳)
+DESCRIPTION:국내외 Conference\, Corporate Day\n참가 4곳:\n- 달바
+ 글로벌  국내외 Conference\, Corporate Day 참가  https://dart.fss.
+ or.kr/dsaf001/main.do?rcpNo=20261126800680\n- 티움바이오 13:15 NH투
+ 자증권 Corporate Day 참가  https://dart.fss.or.kr/dsaf001/main.do?rc
+ pNo=20261124900773\n- 온코닉테라퓨틱스 14:10 NH투자증권 Corpo
+ rate Day 참가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125900
+ 280\n- 한국콜마 16:00 대면미팅  https://dart.fss.or.kr/dsaf001/ma
+ in.do?rcpNo=20261126800168
+END:VEVENT
+BEGIN:VEVENT
+UID:3c20a04a42d8bbc3757fc7129dcce2b2@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 대신증권 (이뮨온시아 외 1곳)
+DESCRIPTION:대신 C-Level Corporate Day\n참가 2곳:\n- 이뮨온시아 
+ 09:10 프리젠테이션 및 질의응답  https://dart.fss.or.kr/dsaf001
+ /main.do?rcpNo=20261124900644\n- 큐리오시스 13:10 대신 C-Level Cor
+ porate Day 참가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=202611259
+ 00137
+END:VEVENT
+BEGIN:VEVENT
+UID:183d7c84c1f9625467d9ae7ff97f2e6d@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261127
+DTEND;VALUE=DATE:20261128
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 한화투자증권 (한국콜마)
+DESCRIPTION:한화투자증권 화장품 Corporate Day\n참가 1곳:\n- 
+ 한국콜마 14:10 대면미팅  https://dart.fss.or.kr/dsaf001/main.do?r
+ cpNo=20261126800161
+END:VEVENT
+BEGIN:VEVENT
+UID:0b4a660ecc29da2773235b55e8a5c098@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261201
+DTEND;VALUE=DATE:20261202
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · NH투자증권 (글로벌테크놀로지 외 2곳)
+DESCRIPTION:NH투자증권 주관 'NH Mid·Small Cap Corporate Day 2026\n
+ 참가 3곳:\n- 글로벌테크놀로지 13:00 NH Mid-Small Cap Corporate
+  Day 2026 참가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026112790
+ 1122\n- 녹십자웰빙 14:20 NH <Mid-Small cap Corporate Day 2026> 참
+ 가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261126900134\n- 아
+ 이마켓코리아 15:30 One-on-One 및 소규모 그룹 미팅  https://
+ dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800985
+END:VEVENT
+BEGIN:VEVENT
+UID:5721b76668d3121604c45828883eb268@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · BNK투자증권 (엘티씨)
+DESCRIPTION:BNK투자증권 주관 반도체 Corporate Day\n참가 1곳:\n
+ - 엘티씨 15:00 BNK투자증권 주관 반도체 Corporate Day 참가  
+ https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261124900557
+END:VEVENT
+BEGIN:VEVENT
+UID:fd0b7e1854fb1da041bf9f04e43fa16d@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · KB증권 (피스피스스튜디오)
+DESCRIPTION:2026년 하반기 <KB-SmallCap Corporate Day>\n참가 1곳:\n-
+  피스피스스튜디오 16:00 2026년 하반기 <KB-SmallCap Corporate 
+ Day> 참가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261125900129
+END:VEVENT
+BEGIN:VEVENT
+UID:73eb8ac7b58ca09727e7279f02827984@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · NH투자증권 (애니플러스 외 1곳)
+DESCRIPTION:NH Mid-Small Cap Corporate Day 2026\n참가 2곳:\n- 애니플
+ 러스 13:10 NH Mid-Small Cap Corporate Day 2026 참가  https://dart.fss
+ .or.kr/dsaf001/main.do?rcpNo=20261130900893\n- 엠케이전자 14:20 NH
+ 투자증권 2026 Corporate Day 참가  https://dart.fss.or.kr/dsaf001/ma
+ in.do?rcpNo=20261201900813
+END:VEVENT
+BEGIN:VEVENT
+UID:ca0320b6fcaa1907456b17c0c7c231b6@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 다올투자증권 (엠엑스로보틱스 외 1곳)
+DESCRIPTION:엠엑스온ㆍ엠엑스로보틱스 공동 IR 행사 'ONE MX 
+ Day\n참가 2곳:\n- 엠엑스로보틱스 14:00 엠엑스온ㆍ엠엑스
+ 로보틱스 공동 IR 행사 'ONE MX Day' 개최  https://dart.fss.or.kr
+ /dsaf001/main.do?rcpNo=20261118900083\n- 엠엑스온 14:00 엠엑스온
+ ·엠엑스로보틱스 공동 IR 행사 'One MX Day' 개최  https://dar
+ t.fss.or.kr/dsaf001/main.do?rcpNo=20261118900047
+END:VEVENT
+BEGIN:VEVENT
+UID:6c6ffc18de56e4bb00e02ccad09c87d2@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261202
+DTEND;VALUE=DATE:20261203
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 삼성증권 (NAVER 외 2곳)
+DESCRIPTION:2026 삼성증권 AIDC Corporate Day\n참가 3곳:\n- NAVER  
+ 대면 미팅 실시  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=202612
+ 01800490\n- NHN 14:00 투자자 대면미팅  https://dart.fss.or.kr/dsaf
+ 001/main.do?rcpNo=20261201800671\n- LG씨엔에스 15:40 Group Meeting  h
+ ttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127800401
+END:VEVENT
+BEGIN:VEVENT
+UID:294fa8cb1e119f286d4b312efd9e1a6c@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · NH투자증권 (슈어소프트테크)
+DESCRIPTION:NH투자증권 주관 CORP DAY\n참가 1곳:\n- 슈어소프
+ 트테크 13:10 NH투자증권 주관 CORP DAY 참가  https://dart.fss.o
+ r.kr/dsaf001/main.do?rcpNo=20261203900234
+END:VEVENT
+BEGIN:VEVENT
+UID:15e4deb45fa8f916696054b51eef8145@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261203
+DTEND;VALUE=DATE:20261204
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 다올투자증권 (금호건설)
+DESCRIPTION:2026 겨울 Corporate Day\n참가 1곳:\n- 금호건설 14:00 
+ Zoom  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261130800983
+END:VEVENT
+BEGIN:VEVENT
+UID:639a99c4c6cf36838a798331362a68e8@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · BNK투자증권 (에이디테크놀로지 외 1곳)
+DESCRIPTION:BNK투자증권 <2026 반도체 Corporate day>\n참가 2곳:\n
+ - 에이디테크놀로지 13:00 BNK투자증권 <2026 반도체 Corporat
+ e day> 참가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026120390036
+ 9\n- 에이직랜드 14:30 그룹미팅  https://dart.fss.or.kr/dsaf001/m
+ ain.do?rcpNo=20261202900172
+END:VEVENT
+BEGIN:VEVENT
+UID:9f425b8bc9936d9056d6cb8bc1453d35@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261204
+DTEND;VALUE=DATE:20261205
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 다올투자증권 (삼기에너지솔루션즈 외 2
+ 곳)
+DESCRIPTION:다올투자증권 2026 겨울 중·소형주 Corporate Day\n
+ 참가 3곳:\n- 삼기에너지솔루션즈 10:30 다올투자증권 Corp
+ orate Day 참가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026120290
+ 0466\n- HL D&I 14:00 대면미팅  https://dart.fss.or.kr/dsaf001/main.do
+ ?rcpNo=20261202800254\n- 압타바이오 14:00 다올투자증권 2026 
+ 겨울 중·소형주 Corporate Day 참가  https://dart.fss.or.kr/dsaf00
+ 1/main.do?rcpNo=20261201900247
+END:VEVENT
+BEGIN:VEVENT
+UID:4f15bef34474ff594fb9761aa166a11a@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 맥쿼리증권 (한미반도체)
+DESCRIPTION:맥쿼리증권 'Macquarie Asia Conference 2026\n참가 1곳:\
+ n- 한미반도체  One-on-One 및 그룹 미팅  https://dart.fss.or.kr/
+ dsaf001/main.do?rcpNo=20261203800123
+END:VEVENT
+BEGIN:VEVENT
+UID:6e7a0e604f40faeec812df401304a171@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 유진투자증권 (오로스테크놀로지 외 1곳
+ )
+DESCRIPTION:유진투자증권 온라인 Corporate Day\n참가 2곳:\n- 
+ 오로스테크놀로지 10:30 [유진 온라인 CORPORATE DAY] 참가  h
+ ttps://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261127900243\n- 대봉엘
+ 에스 13:30 유진투자증권 온라인 Corporate Day 참가  https://d
+ art.fss.or.kr/dsaf001/main.do?rcpNo=20261204900143
+END:VEVENT
+BEGIN:VEVENT
+UID:04b2fc15af8bbc66e7b0c001401a692d@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261207
+DTEND;VALUE=DATE:20261208
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 한화투자증권 (제일기획)
+DESCRIPTION:한화투자증권 주관 Corporate Day\n참가 1곳:\n- 제
+ 일기획 14:00 컨퍼런스콜  https://dart.fss.or.kr/dsaf001/main.do?r
+ cpNo=20261130800573
+END:VEVENT
+BEGIN:VEVENT
+UID:a2724d4d5f7abed52dd9083a06be4c60@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · IBK투자증권 (스피어 외 6곳)
+DESCRIPTION:12/8 IBK투자증권 주관 KOSDAQ 붐업 데이 참가 12/9 
+ 유진투자증권 주관 온라인 Corporate\n참가 7곳:\n- 스피어 
+ 09:00 IBK투자증권 KOSDAQ 붐업데이 참가  https://dart.fss.or.kr/
+ dsaf001/main.do?rcpNo=20261119900165\n- 이노스페이스 09:00 IBK 금
+ 융그룹 제2회 KOSDAQ 붐업 데이 참가  https://dart.fss.or.kr/dsa
+ f001/main.do?rcpNo=20261207900641\n- 제이브이엠 09:00 그룹 미팅 
+  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900275\n- 선익시
+ 스템 10:00 소규모 그룹 미팅  https://dart.fss.or.kr/dsaf001/main
+ .do?rcpNo=20261120900319\n- 클래시스 13:00 12/8 IBK투자증권 주
+ 관 KOSDAQ 붐업 데이 참가 12/9 유진투자증권 주관 온라인 
+ Corporate Day 참가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=202612
+ 03900251\n- 덕산하이메탈 14:00 IBK금융그룹 코스닥 붐업 데
+ 이  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900319\n- KH바
+ 텍 15:00 대면미팅  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2026
+ 1201900230
+END:VEVENT
+BEGIN:VEVENT
+UID:d8fd7d4b774713154fe82b08c8a27551@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · KB증권 (GC메디아이)
+DESCRIPTION:2026 하반기 KB SmallCap Corporate Day (Zoom)\n참가 1곳:\
+ n- GC메디아이 16:00 2026 하반기 KB SmallCap Corporate Day (Zoom) 
+ 참가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900654
+END:VEVENT
+BEGIN:VEVENT
+UID:992d969341da8524059bd9ee272efa6c@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 유진투자증권 (코스맥스)
+DESCRIPTION:유진투자증권 주관 국내기관투자자 대상 유진 
+ 온라인 Corporate Day 진행_ 3분기 실적 설명\n참가 1곳:\n- 
+ 코스맥스 13:30 컨퍼런스콜  https://dart.fss.or.kr/dsaf001/main.d
+ o?rcpNo=20261207800549
+END:VEVENT
+BEGIN:VEVENT
+UID:dfe0fa5d465083a7a7e80b07102485a8@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261208
+DTEND;VALUE=DATE:20261209
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 한화투자증권 (강원랜드)
+DESCRIPTION:한화 4Q26 Corporate Day\n참가 1곳:\n- 강원랜드 15:00 
+ 한화 4Q26 Corporate Day 참가  https://dart.fss.or.kr/dsaf001/main.do?
+ rcpNo=20261207800474
+END:VEVENT
+BEGIN:VEVENT
+UID:50689aed143116015c6abcf5ac97ac7a@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · IBK투자증권 (온코닉테라퓨틱스 외 4곳)
+DESCRIPTION:IBK금융그룹 제2회 KOSDAQ붐업데이\n참가 5곳:\n- 
+ 온코닉테라퓨틱스  IBK금융그룹 제2회 KOSDAQ붐업데이 참
+ 가  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261207900240\n- 대
+ 양전기공업 09:00 IBK투자증권 KOSDAQ 붐업데이 참가  https:/
+ /dart.fss.or.kr/dsaf001/main.do?rcpNo=20261204900305\n- 네패스 10:00 I
+ BK투자증권 KOSDAQ 붐업데이 참가  https://dart.fss.or.kr/dsaf001
+ /main.do?rcpNo=20261207900324\n- 큐렉소 14:00 대면미팅  https://da
+ rt.fss.or.kr/dsaf001/main.do?rcpNo=20261202900065\n- 월덱스 15:00 IBK 
+ 금융그룹\, 코스닥 붐업데이 참가  https://dart.fss.or.kr/dsaf
+ 001/main.do?rcpNo=20261207900367
+END:VEVENT
+BEGIN:VEVENT
+UID:44b9be7a3c485ea275e1623ce75d55b7@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · KB증권 (대봉엘에스)
+DESCRIPTION:KB증권 Corporate Day\n참가 1곳:\n- 대봉엘에스 15:00 
+ KB증권 Corporate Day 참가  https://dart.fss.or.kr/dsaf001/main.do?rcp
+ No=20261207900241
+END:VEVENT
+BEGIN:VEVENT
+UID:183f0cfcb159eeb1fe97425eb1dbaaec@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261209
+DTEND;VALUE=DATE:20261210
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 메리츠증권 (다원넥스뷰)
+DESCRIPTION:메리츠증권 Corporate Day\n참가 1곳:\n- 다원넥스뷰
+  13:00 메리츠증권 Corporate Day 참석  https://dart.fss.or.kr/dsaf0
+ 01/main.do?rcpNo=20261118900226
+END:VEVENT
+BEGIN:VEVENT
+UID:374733bde42cd8785e5e60940ca8120a@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · KB증권 (엠엑스온 외 1곳)
+DESCRIPTION:KB증권 주관 온라인 Corporate Day\n참가 2곳:\n- 엠
+ 엑스온 15:00 KB증권 주관 온라인 Corporate Day 참가  https://d
+ art.fss.or.kr/dsaf001/main.do?rcpNo=20261204900183\n- 엠엑스로보틱
+ 스 16:00 KB증권 주관 온라인 Corporate Day 참가  https://dart.fs
+ s.or.kr/dsaf001/main.do?rcpNo=20261204900301
+END:VEVENT
+BEGIN:VEVENT
+UID:b9be8ccea216b1195b18f1826f7e1546@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261210
+DTEND;VALUE=DATE:20261211
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 한화투자증권 (현대모비스)
+DESCRIPTION:한화투자증권 Corporate Day\n참가 1곳:\n- 현대모비
+ 스 15:00 컨퍼런스콜  https://dart.fss.or.kr/dsaf001/main.do?rcpNo=2
+ 0261209800422
+END:VEVENT
+BEGIN:VEVENT
+UID:cf91bfc118c65888d14bf77cd29d373c@invest-calendar
+DTSTAMP:20261209T152554Z
+DTSTART;VALUE=DATE:20261215
+DTEND;VALUE=DATE:20261216
+TRANSP:TRANSPARENT
+SUMMARY:콥데이 · 한화투자증권 (와이지엔터테인먼트)
+DESCRIPTION:한화투자증권 주관 Corporate Day\n참가 1곳:\n- 와
+ 이지엔터테인먼트 14:20 Group Meeting  https://dart.fss.or.kr/dsaf
+ 001/main.do?rcpNo=20261208900723
+END:VEVENT
 END:VCALENDAR

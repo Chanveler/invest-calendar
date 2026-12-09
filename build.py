@@ -106,30 +106,13 @@ def dart_key():
     return open(os.path.expanduser("~/.opendart_key")).read().strip()
 
 
+KR_ONLY = ["삼성전자", "SK하이닉스"]     # 2026-12-10 사용자 지시: 국내 실적은 반도체 두 곳만
+
+
 def universe():
     L = json.load(open(os.path.join(DATA, "dart_listed.json"), encoding="utf-8"))
-    names = {}
-    for f in glob.glob(os.path.expanduser("~/Claude/10. 국내 기업 분석/reports/*/*_종합리포트.html")):
-        names.setdefault(os.path.basename(f).split("_")[0], set()).add("기업분석 리포트")
-    for f in glob.glob(os.path.expanduser("~/Claude/70. 섹터 백과/IR·탐방·세미나 원문/*/*/*정리.md")):
-        names.setdefault(f.split("/")[-2], set()).add("IR·탐방 정리")
-    for x in json.load(open(OVERSEAS, encoding="utf-8"))["companies"]:
-        for k in x.get("koChain") or []:
-            names.setdefault(k["name"], set()).add("해외 밸류체인")
-    extra = os.path.join(DATA, "kr_extra.json")                 # 손으로 더하는 종목
-    for n in (json.load(open(extra, encoding="utf-8")) if os.path.exists(extra) else []):
-        names.setdefault(n, set()).add("직접 추가")
-    out, miss = {}, []
-    for n, s in names.items():
-        m = ALIAS.get(n, n)
-        if m in L:
-            o = out.setdefault(m, {"corp_code": L[m][0], "code": L[m][1], "src": set()})
-            o["src"] |= s
-        else:
-            miss.append(n)
-    json.dump({k: {**v, "src": sorted(v["src"])} for k, v in out.items()},
-              open(os.path.join(DATA, "kr_universe.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
-    return out, sorted(miss)
+    out = {n: {"corp_code": L[n][0], "code": L[n][1], "src": {"대표 기업"}} for n in KR_ONLY if n in L}
+    return out, [n for n in KR_ONLY if n not in L]
 
 
 def dart_list(cc, ty, bgn):
@@ -214,15 +197,6 @@ def kr():
                     ev.append({"key": f"{cc}|{kind}|{q}", "date": x[0], "title": f"{name} {q[2:]} {kind}",
                                "desc": f"종목코드 {u['code']} · 공시 완료\n목록: {src}",
                                "url": f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={x[1]}"})
-        for r in rows:
-            nm = r["report_nm"]
-            d = D(f"{r['rcept_dt'][:4]}-{r['rcept_dt'][4:6]}-{r['rcept_dt'][6:]}")
-            if "기업설명회" in nm and d >= TODAY - datetime.timedelta(days=60):
-                ds = ir_date(r["rcept_no"])
-                if ds and D(ds) >= TODAY - datetime.timedelta(days=30):
-                    ev.append({"key": f"{cc}|IR|{ds}", "date": D(ds), "title": f"{name} 기업설명회(IR)",
-                               "desc": f"종목코드 {u['code']} · DART 안내공시 기준 확정\n목록: {src}",
-                               "url": f"https://dart.fss.or.kr/dsaf001/main.do?rcpNo={r['rcept_no']}"})
         # 예상: 작년 같은 분기 발표일 + 364일(같은 요일). 이미 발표됐거나 그 근처에 IR이 잡혔으면 넣지 않음
         for q, (d1, d2) in list(have.items()):
             nq = f"{int(q[:4]) + 1}{q[4:]}"
@@ -233,8 +207,6 @@ def kr():
                     continue
                 nd = d + datetime.timedelta(days=364)
                 if nd < TODAY:
-                    continue
-                if kind == "실적발표" and any(e["key"].startswith(f"{cc}|IR|") and abs((e["date"] - nd).days) <= 20 for e in ev):
                     continue
                 ev.append({"key": f"{cc}|E{kind}|{nq}", "date": nd, "title": f"(예상) {name} {nq[2:]} {kind}",
                            "desc": f"종목코드 {u['code']} · 작년 같은 분기 {kind}일({d})을 기준으로 한 추정. DART 공시가 나오면 확정으로 바뀜\n목록: {src}"})
@@ -275,6 +247,22 @@ def macro():
     return [e for e in ev if e["date"] >= TODAY - datetime.timedelta(days=60)]
 
 
+# ───────────────────────── 증권사 콥데이(DART 전체 상장사 IR 안내공시)
+def corpday_events():
+    import corpday
+    ev = []
+    for g in corpday.groups(corpday.scan()):
+        if g["date"] < str(TODAY - datetime.timedelta(days=30)):
+            continue
+        names = [c["corp"] for c in g["cos"]]
+        title = f"콥데이 · {g['broker']} ({names[0]}" + (f" 외 {len(names) - 1}곳)" if len(names) > 1 else ")")
+        desc = [g["event"] or "", f"참가 {len(names)}곳:"] + [
+            f"- {c['corp']} {c.get('time') or ''} {c.get('how') or ''}".rstrip() + f"  {c['url']}" for c in g["cos"]]
+        ev.append({"key": f"cd|{g['date']}|{g['broker']}|{g['event']}", "date": D(g["date"]), "title": title,
+                   "desc": "\n".join(x for x in desc if x)})
+    return ev
+
+
 # ───────────────────────── 콥데이·탐방(손으로 추가)
 MAN = os.path.join(DATA, "manual.json")
 
@@ -305,7 +293,7 @@ def add(cal, ds, title, memo="", tm=None):
 
 # ───────────────────────── 만들기·올리기
 def build_all():
-    allev = {"overseas": overseas(), "kr": kr(), "macro": macro(), "corpday": manual("corpday"), "visit": manual("visit")}
+    allev = {"overseas": overseas(), "kr": kr(), "macro": macro(), "corpday": corpday_events() + manual("corpday"), "visit": manual("visit")}
     for cal, ev in allev.items():
         open(os.path.join(DOCS, f"{cal}.ics"), "w", encoding="utf-8", newline="").write(ics(cal, ev))
     json.dump({c: [{**e, "date": str(e["date"]), "dt": e["dt"].isoformat() if e.get("dt") else None} for e in ev]
