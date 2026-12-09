@@ -105,7 +105,7 @@ FOREIGN = re.compile(r"Morgan|Stanley|모건|Macquarie|맥쿼리|JP|J\.P|제이�
 def is_corpday(d):
     """증권사 주관 행사만(사용자 지시: 일반 투자자가 갈 수 있는 증권사 콥데이). 1:1 NDR·실적발표·회사 자체 행사 제외."""
     b = broker_of(d)
-    if not b or not d.get("date") or FOREIGN.search(b) or FOREIGN.search(d.get("broker") or ""):
+    if not b or not d.get("date") or FOREIGN.search(b):
         return False
     t = _txt(d)
     strong = re.search(r"Corporate|코퍼레이트|콥데이|붐업|Day|데이|Conference(?!\s*Call)|컨퍼런스(?!\s*콜)|콘퍼런스|Forum|포럼|Summit|서밋|Week", t, re.I)
