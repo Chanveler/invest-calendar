@@ -310,6 +310,8 @@ def build_all():
         open(os.path.join(DOCS, f"{cal}.ics"), "w", encoding="utf-8", newline="").write(ics(cal, ev))
     json.dump({c: [{**e, "date": str(e["date"]), "dt": e["dt"].isoformat() if e.get("dt") else None} for e in ev]
                for c, ev in allev.items()}, open(os.path.join(DATA, "events.json"), "w", encoding="utf-8"), ensure_ascii=False)
+    import shutil
+    shutil.copy(os.path.join(DATA, "events.json"), os.path.join(DOCS, "events.json"))   # 웹 달력이 읽음
     rows = "".join(f"<tr><td>{CALS[c]}</td><td>{len(e)}</td><td><code>{SITE}/{c}.ics</code></td>"
                    f"<td><a href='webcal://chanveler.github.io/invest-calendar/{c}.ics'>애플 캘린더에 추가</a> · "
                    f"<a href='https://calendar.google.com/calendar/r?cid={urllib.parse.quote('webcal://chanveler.github.io/invest-calendar/' + c + '.ics')}'>구글 캘린더에 추가</a></td></tr>"
@@ -318,7 +320,7 @@ def build_all():
 <meta name=viewport content="width=device-width,initial-scale=1"><title>투자 캘린더</title>
 <style>body{{font-family:-apple-system,'Apple SD Gothic Neo',sans-serif;background:#0f1319;color:#eef1f7;max-width:960px;margin:40px auto;padding:0 16px;line-height:1.6}}
 table{{border-collapse:collapse;width:100%}}td,th{{border-bottom:1px solid #2a3340;padding:8px;text-align:left}}a{{color:#8ab4ff}}code{{color:#cfd8e3;font-size:13px}}</style>
-<h1>투자 캘린더</h1><p>구독하면 매일 새벽 자동으로 갱신됩니다(구글은 반나절~하루 늦게 반영).</p>
+<h1>투자 캘린더</h1><p><a href='calendar.html'>달력으로 보기</a></p><p>구독하면 매일 새벽 자동으로 갱신됩니다(구글은 반나절~하루 늦게 반영).</p>
 <table><tr><th>캘린더</th><th>일정 수</th><th>구독 주소</th><th>바로 추가</th></tr>{rows}</table>
 <p>갱신: {datetime.datetime.now(KST):%Y-%m-%d %H:%M} KST</p>""")
     return {c: len(e) for c, e in allev.items()}

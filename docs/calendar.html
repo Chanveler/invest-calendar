@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>투자 캘린더</title>
+<style>
+:root{--bg:#0f1319;--card:#161b23;--ink:#eef1f7;--line:#2a3340;--pri:#8ab4ff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:-apple-system,'Pretendard','Apple SD Gothic Neo',sans-serif}
+header{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding:16px 20px}
+h1{font-size:24px;margin:0 12px 0 0}button{background:#232b36;color:var(--ink);border:1px solid var(--line);border-radius:6px;padding:6px 12px;font-size:15px;cursor:pointer}
+.tg{display:flex;gap:6px;flex-wrap:wrap}.tg label{display:flex;align-items:center;gap:5px;padding:4px 10px;border:1px solid var(--line);border-radius:14px;font-size:14px;cursor:pointer}
+.dot{width:10px;height:10px;border-radius:3px;display:inline-block}
+.grid{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;padding:0 20px}
+.dow{font-weight:700;padding:6px}.cell{background:var(--card);min-height:120px;padding:6px;border:1px solid var(--line);cursor:pointer;overflow:hidden}
+.cell.out{background:var(--bg);cursor:default}.cell.today{border:2px solid var(--pri)}.cell:hover:not(.out){border-color:var(--pri)}
+.dn{font-weight:700;margin-bottom:3px}.it{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.45}.more{font-size:12.5px}
+#side{padding:16px 20px 40px}#side h2{font-size:19px}#side li{margin:6px 0;line-height:1.5}#side .d{font-size:13px;color:#d6dde7;white-space:pre-line;margin-left:16px}
+a{color:var(--pri)}@media(max-width:700px){.it{font-size:10.5px}.cell{min-height:80px}}
+</style></head><body>
+<header><h1>투자 캘린더</h1><button id="pv">이전 달</button><b id="ttl"></b><button id="nx">다음 달</button><button id="td">오늘</button>
+<div class="tg" id="tg"></div><a href="./">구독하기</a></header>
+<div class="grid" id="g"></div><div id="side"></div>
+<script>
+const STY={macro:["#ffb454","매크로",0],corpday:["#c792ea","콥데이",1],visit:["#ff7eb6","탐방",1],kr:["#7ee787","국내 실적",2],overseas:["#79c0ff","해외 실적",3]};
+let EV={},on=new Set(Object.keys(STY)),cur=new Date();cur.setDate(1);
+const kst=s=>{const d=new Date(s);return new Date(d.getTime()+(9*60+d.getTimezoneOffset())*60000)};
+const key=d=>d.getFullYear()+"-"+String(d.getMonth()+1).padStart(2,"0")+"-"+String(d.getDate()).padStart(2,"0");
+fetch("events.json").then(r=>r.json()).then(j=>{for(const[c,es]of Object.entries(j))for(const e of es){const t=e.dt?kst(e.dt):null;const k=t?key(t):e.date;(EV[k]=EV[k]||[]).push({...e,cal:c,time:t?String(t.getHours()).padStart(2,"0")+":"+String(t.getMinutes()).padStart(2,"0"):""})}
+ const tg=document.getElementById("tg");for(const[c,[col,nm]]of Object.entries(STY)){const l=document.createElement("label");l.innerHTML=`<input type=checkbox checked><span class=dot style="background:${col}"></span>${nm}`;l.querySelector("input").onchange=ev=>{ev.target.checked?on.add(c):on.delete(c);draw()};tg.appendChild(l)}
+ draw();show(key(new Date()),false)});
+function items(k){return(EV[k]||[]).filter(e=>on.has(e.cal)).sort((a,b)=>STY[a.cal][2]-STY[b.cal][2]||a.title.localeCompare(b.title))}
+function draw(){const g=document.getElementById("g");g.innerHTML="";document.getElementById("ttl").textContent=`${cur.getFullYear()}년 ${cur.getMonth()+1}월`;
+ "일월화수목금토".split("").forEach((w,i)=>{const d=document.createElement("div");d.className="dow";d.textContent=w;d.style.color=i==0?"#ff8a8a":i==6?"#8ab4ff":"";g.appendChild(d)});
+ const s=new Date(cur);s.setDate(1-s.getDay());const tk=key(new Date());
+ for(let i=0;i<42;i++){const d=new Date(s);d.setDate(s.getDate()+i);if(i>=35&&d.getMonth()!=cur.getMonth())break;const k=key(d),c=document.createElement("div"),inm=d.getMonth()==cur.getMonth();
+  c.className="cell"+(inm?"":" out")+(k==tk?" today":"");if(inm){const it=items(k);c.innerHTML=`<div class=dn>${d.getDate()}</div>`+it.slice(0,6).map(e=>`<div class=it style="color:${STY[e.cal][0]}">${e.title}</div>`).join("")+(it.length>6?`<div class=more>외 ${it.length-6}건</div>`:"");c.onclick=()=>show(k)}g.appendChild(c)}}
+function show(k,sc=true){const it=items(k),sd=document.getElementById("side");
+ sd.innerHTML=`<h2>${k} 일정 ${it.length}건</h2><ul>`+it.map(e=>`<li><span class=dot style="background:${STY[e.cal][0]}"></span> [${STY[e.cal][1]}] <b>${e.title}</b>${e.time?" · "+e.time:""}${e.url?` · <a href="${e.url}" target=_blank>원문</a>`:""}<div class=d>${(e.desc||"").replace(/</g,"&lt;")}</div></li>`).join("")+"</ul>";if(sc)sd.scrollIntoView({behavior:"smooth"})}
+pv.onclick=()=>{cur.setMonth(cur.getMonth()-1);draw()};nx.onclick=()=>{cur.setMonth(cur.getMonth()+1);draw()};td.onclick=()=>{cur=new Date();cur.setDate(1);draw();show(key(new Date()))};
+</script></body></html>
