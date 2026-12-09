@@ -87,7 +87,7 @@ def scan(days=45):
 def broker_of(d):
     txt = re.sub(r"\s+", "", " ".join([d.get("broker") or "", d.get("how") or "", d.get("purpose") or ""]))
     txt = txt.replace("IBK급융그룹", "IBK금융그룹").replace("IBK금융그룹", "IBK투자증권")
-    names = re.findall(r"([가-힣A-Za-z&·]{1,10}?(?:투자)?증권)", txt)
+    names = re.findall(r"([가-힣A-Za-z&·.]{1,25}?(?:투자)?증권)", txt)
     names = [n for n in names if n not in ("투자증권", "증권")]
     return names[0] if names else ""
 
@@ -96,10 +96,16 @@ def _txt(d):
     return f"{d.get('purpose', '')} {d.get('how', '')}"
 
 
+# 외국계 증권사 행사(해외 기관 대상) — 일반 투자자 참가 불가라 뺌(사용자 지시 2026-12-10)
+FOREIGN = re.compile(r"Morgan|Stanley|모건|Macquarie|맥쿼리|JP|J\.P|제이피|Goldman|골드만|Citi|씨티|UBS|CLSA|Nomura|노무라|"
+                     r"Jefferies|제프리스|HSBC|BofA|Merrill|메릴|BNP|Daiwa|다이와|Barclays|바클레이즈|Credit|CS|Mizuho|미즈호|"
+                     r"SMBC|Bernstein|번스타인|Deutsche|도이치|Citigroup|Macq|외국계", re.I)
+
+
 def is_corpday(d):
     """증권사 주관 행사만(사용자 지시: 일반 투자자가 갈 수 있는 증권사 콥데이). 1:1 NDR·실적발표·회사 자체 행사 제외."""
     b = broker_of(d)
-    if not b or not d.get("date"):
+    if not b or not d.get("date") or FOREIGN.search(b) or FOREIGN.search(d.get("broker") or ""):
         return False
     t = _txt(d)
     strong = re.search(r"Corporate|코퍼레이트|콥데이|붐업|Day|데이|Conference(?!\s*Call)|컨퍼런스(?!\s*콜)|콘퍼런스|Forum|포럼|Summit|서밋|Week", t, re.I)
