@@ -117,21 +117,53 @@ def event_name(d):
     return ""
 
 
+def bkey(b):
+    return re.sub(r"\s|투자|주식회사|\(주\)", "", b or "").replace("증권", "")
+
+
+INVITES = os.path.join(DATA, "invites.json")     # 초대장 그림에서 읽은 행사(초대장이 가장 정확: BNK 12/2~4 DART 3곳 vs 초대장 11곳)
+WEBADD = os.path.join(DATA, "corpday_web.json")  # 인터넷 검색으로 더 찾은 참가사 {"<날짜>|<증권사>": [{"corp","time","url"}]}
+
+
 def groups(cache):
     G = {}
+
+    def grp(date, broker):
+        return G.setdefault((date, bkey(broker)), {"date": date, "broker": broker, "event": "", "place": "", "note": "", "cos": []})
+
+    def add(g, corp, time_, how, url, src, no=None):
+        for c in g["cos"]:
+            if re.sub(r"\s", "", c["corp"]).lower() == re.sub(r"\s", "", corp).lower():
+                if src not in c["src"]:
+                    c["src"].append(src)
+                c["time"] = c.get("time") or time_
+                c["url"] = c.get("url") or url
+                return
+        g["cos"].append({"corp": corp, "time": time_, "how": how, "url": url, "src": [src], "no": no})
+
+    for inv in (json.load(open(INVITES, encoding="utf-8")) if os.path.exists(INVITES) else []):
+        for day in inv["days"]:
+            g = grp(day["date"], inv["broker"])
+            g["broker"], g["event"], g["place"] = inv["broker"], inv["event"], inv.get("place", "")
+            g["note"] = inv.get("note", "")
+            for c in day["cos"]:
+                add(g, c["corp"], c.get("time"), "", "", "초대장")
     for no, d in cache.items():
         if not is_corpday(d):
             continue
-        b = broker_of(d)
-        # 같은 증권사·같은 날 = 한 행사(행사명 표기가 회사마다 조금씩 달라도 묶음)
-        g = G.setdefault((d["date"], b), {"date": d["date"], "broker": b, "event": "", "cos": []})
-        if len(event_name(d)) > len(g["event"]):
-            g["event"] = event_name(d)
-        if all(c["corp"] != d["corp"] for c in g["cos"]):
-            g["cos"].append({"corp": d["corp"], "time": d.get("time"), "how": d.get("how"), "url": d["url"], "no": no})
+        g = grp(d["date"], broker_of(d))
+        if not g["event"] or (len(event_name(d)) > len(g["event"]) and "초대장" not in str(g["cos"])):
+            g["event"] = g["event"] or event_name(d)
+        add(g, d["corp"], d.get("time"), d.get("how"), d["url"], "DART", no)
+    web = json.load(open(WEBADD, encoding="utf-8")) if os.path.exists(WEBADD) else {}
+    for k, cos in web.items():
+        date, broker = k.split("|", 1)
+        g = grp(date, broker)
+        for c in cos:
+            add(g, c["corp"], c.get("time"), "", c.get("url", ""), "웹")
     out = sorted(G.values(), key=lambda g: (g["date"], -len(g["cos"])))
     for g in out:
-        g["cos"].sort(key=lambda c: (c.get("time") or "", c["corp"]))
+        g["cos"].sort(key=lambda c: (c.get("time") or "99", c["corp"]))
     return out
 
 
@@ -153,15 +185,18 @@ def post_new(gs):
         new.append((g, added, k in seen)); seen[k] = names
     if not new:
         return 0
-    L = ["## 새로 확인된 증권사 콥데이", "DART 기업설명회 안내공시에서 증권사 주관 행사만 골랐습니다. 회사 이름을 누르면 공시 원문(시간·장소·IR 자료 게재 위치)."]
+    L = ["## 새로 확인된 증권사 콥데이", "출처: 초대장(가장 정확) · DART 기업설명회 공시 · 웹. 링크가 있는 회사는 DART 원문(시간·장소·IR 자료 위치)."]
     for g, added, upd in new:
         d = datetime.date.fromisoformat(g["date"])
         L += ["", f"**{d:%m/%d}({W[d.weekday()]}) {g['broker']}**" + (f" · {g['event']}" if g["event"] else "")
-              + (f" · 추가 {len(added)}곳" if upd else f" · {len(g['cos'])}곳")]
+              + (f" · 추가 {len(added)}곳" if upd else f" · {len(g['cos'])}곳") + (f" · {g['place']}" if g.get("place") else "")]
+        if g.get("note"):
+            L.append(f"(참고: {g['note']})")
         for c in g["cos"]:
             if upd and c["corp"] not in added:
                 continue
-            L.append(f"- [{c['corp']}](<{c['url']}>)" + (f" {c['time']}" if c.get("time") else "") + (f" · {c['how']}" if c.get("how") else ""))
+            nm = f"[{c['corp']}](<{c['url']}>)" if c.get("url") else c["corp"]
+            L.append(f"- {nm}" + (f" {c['time']}" if c.get("time") else "") + f" · {'·'.join(c['src'])}")
     for part in split("\n".join(L)):
         api("POST", f"/channels/{ch}/messages", {"content": part, "flags": 4})
     json.dump(seen, open(SEEN, "w"), ensure_ascii=False, indent=1)

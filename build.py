@@ -257,7 +257,11 @@ def corpday_events():
         names = [c["corp"] for c in g["cos"]]
         title = f"콥데이 · {g['broker']} ({names[0]}" + (f" 외 {len(names) - 1}곳)" if len(names) > 1 else ")")
         desc = [g["event"] or "", f"참가 {len(names)}곳:"] + [
-            f"- {c['corp']} {c.get('time') or ''} {c.get('how') or ''}".rstrip() + f"  {c['url']}" for c in g["cos"]]
+            f"- {c['corp']} {c.get('time') or ''}".rstrip() + f" [{'·'.join(c['src'])}]" + (f" {c['url']}" if c.get("url") else "") for c in g["cos"]]
+        if g.get("place"):
+            desc.insert(1, f"장소: {g['place']}")
+        if g.get("note"):
+            desc.append(f"참고: {g['note']}")
         ev.append({"key": f"cd|{g['date']}|{g['broker']}|{g['event']}", "date": D(g["date"]), "title": title,
                    "desc": "\n".join(x for x in desc if x)})
     return ev

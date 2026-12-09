@@ -11,9 +11,9 @@ BASE = os.path.dirname(os.path.abspath(__file__))
 CH = open(os.path.join(BASE, "data/discord_channel.txt")).read().strip()
 SITE = "https://chanveler.github.io/invest-calendar"
 NAMES = [("overseas", "해외 실적", "해외 기업 282개사 실적 발표일, 관련 국내 기업"),
-         ("kr", "국내 실적", "리포트·IR 정리·해외 밸류체인에 나온 국내 214개사 잠정실적·실적발표·IR"),
+         ("kr", "국내 실적", "삼성전자·SK하이닉스 잠정실적·실적발표"),
          ("macro", "매크로", "FOMC, 미국 CPI·고용, 한국은행 금통위, 한국 수출입동향"),
-         ("corpday", "콥데이", "공유해 주시는 콥데이 일정"),
+         ("corpday", "콥데이", "DART 기업설명회 공시에서 고른 증권사 주관 콥데이(매일 새벽 확인, 새로 잡히면 이 채널에 공유) + 공유해 주시는 일정"),
          ("visit", "탐방", "공유해 주시는 탐방 일정")]
 
 GUIDE = "\n".join(
