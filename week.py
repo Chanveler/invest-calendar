@@ -32,6 +32,8 @@ TASKS = [
     ("19:05", "기술분석 일간", WD, "tech", "1f784b915c6c", "techd", "", "글 없음"),
     ("22:00", "섹터 자료 주간 보충", {6}, "", "9e913f44b7c4", None, "", ""),
 ]
+# 2026-12-28부터 섹터 봇이 돌리는 작업: 본체 크론 id → 섹터 프로필 크론 id
+MOVED = {"17819d33de10": "e98f8498b506", "f3cefb549040": "8466cded52e9", "9e913f44b7c4": "6ca3aa67a475"}
 COL = {"완료": "#7ee787", "늦게 완료": "#ffb454", "진행 중": "#79c0ff", "안 됨": "#ff8a8a", "일부 실패": "#ff8a8a", "예정": "#eef1f7", "없음": "#c9d1dc"}
 LATE = datetime.timedelta(hours=2)
 BAD = re.compile(r"읽기 실패|command not found|Traceback|주간 메우기 실패")
@@ -114,6 +116,8 @@ def last_bad(prof, jid):
 
 def cell(t, d, P, now):
     hm, name, days, prof, jid, kind, link, empty = t
+    if jid in MOVED and d >= datetime.date(2026, 12, 28):
+        prof, jid = "sector", MOVED[jid]
     if d.weekday() not in days:
         return None
     due = datetime.datetime.combine(d, datetime.time.fromisoformat(hm), KST)
