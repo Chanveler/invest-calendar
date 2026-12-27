@@ -244,6 +244,8 @@ def macro():
         ds = ym + "-01"
         ev.append({"key": f"trade|{ym}", "date": D(ds), "dt": at(ds, 9, 0, KST),
                    "title": "한국 수출입동향(전월)", "desc": m["kr_trade"]["출처"]})
+    for ds, t in m.get("krx", {}).get("일정", []):
+        ev.append({"key": f"krx|{ds}", "date": D(ds), "title": t, "desc": f"출처: {m['krx']['출처']}"})
     return [e for e in ev if e["date"] >= TODAY - datetime.timedelta(days=60)]
 
 

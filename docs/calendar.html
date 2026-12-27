@@ -14,9 +14,14 @@ h1{font-size:24px;margin:0 12px 0 0}button{background:#232b36;color:var(--ink);b
 .dn{font-weight:700;margin-bottom:3px}.it{font-size:12.5px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;line-height:1.45}.more{font-size:12.5px}
 #side{padding:16px 20px 40px}#side h2{font-size:19px}#side li{margin:6px 0;line-height:1.5}#side .d{font-size:13px;color:#d6dde7;white-space:pre-line;margin-left:16px}
 a{color:var(--pri)}@media(max-width:700px){.it{font-size:10.5px}.cell{min-height:80px}}
+#wk{padding:0 20px 24px}#wk h2{font-size:20px;margin:0 8px 0 0}.wh{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-bottom:8px}.wh button.on{border-color:var(--pri);color:var(--pri)}.wh span{font-size:13px}
+.ws{overflow-x:auto}#wk table{border-collapse:collapse;width:100%;min-width:980px;font-size:14px}#wk th,#wk td{border:1px solid var(--line);padding:7px 9px;text-align:left;vertical-align:top}#wk td{background:var(--card)}#wk th{background:#1d2430}
+#wk th:first-child{position:sticky;left:0;min-width:128px}#wk .hm{color:var(--pri);font-weight:400;font-size:13px;display:block}#wk .td{border-left:3px solid var(--pri);border-right:3px solid var(--pri)}#wk .at{font-size:12px;color:#d6dde7;display:block}#wk details a{display:block;margin:4px 0;font-size:13px}#wk summary{cursor:pointer}
+@media(max-width:700px){#wk th:first-child{min-width:96px;font-size:13px}#wk table{font-size:13px}}
 </style></head><body>
 <header><h1>투자 캘린더</h1><button id="pv">이전 달</button><b id="ttl"></b><button id="nx">다음 달</button><button id="td">오늘</button>
 <div class="tg" id="tg"></div><a href="./">구독하기</a></header>
+<section id="wk"></section>
 <div class="grid" id="g"></div><div id="side"></div>
 <script>
 const STY={macro:["#ffb454","매크로",0],corpday:["#c792ea","콥데이",1],visit:["#ff7eb6","탐방",1],kr:["#7ee787","국내 실적",2],overseas:["#79c0ff","해외 실적",3]};
@@ -35,4 +40,13 @@ function draw(){const g=document.getElementById("g");g.innerHTML="";document.get
 function show(k,sc=true){const it=items(k),sd=document.getElementById("side");
  sd.innerHTML=`<h2>${k} 일정 ${it.length}건</h2><ul>`+it.map(e=>`<li><span class=dot style="background:${STY[e.cal][0]}"></span> [${STY[e.cal][1]}] <b>${e.title}</b>${e.time?" · "+e.time:""}${e.url?` · <a href="${e.url}" target=_blank>원문</a>`:""}<div class=d>${(e.desc||"").replace(/</g,"&lt;")}</div></li>`).join("")+"</ul>";if(sc)sd.scrollIntoView({behavior:"smooth"})}
 pv.onclick=()=>{cur.setMonth(cur.getMonth()-1);draw()};nx.onclick=()=>{cur.setMonth(cur.getMonth()+1);draw()};td.onclick=()=>{cur=new Date();cur.setDate(1);draw();show(key(new Date()))};
+
+const WC={"완료":"#7ee787","늦게 완료":"#ffb454","진행 중":"#79c0ff","안 됨":"#ff8a8a","예정":"#eef1f7","없음":"#c9d1dc"},esc=t=>String(t).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
+let WK=null,wi=1;
+const loadW=()=>fetch("week.json?"+Date.now()).then(r=>r.json()).then(j=>{WK=j;week()}).catch(()=>{});loadW();setInterval(loadW,600000);
+function wcell(c){if(!c)return"";const l=c.links||[],t=(c.txt||c.s)+(l.length>1?` ${l.length}개`:""),col=`style="color:${WC[c.s]}"`,at=c.at?`<span class=at>${c.at}</span>`:"";
+ if(l.length>1)return`<details><summary ${col}>${t}</summary>${l.map(x=>`<a href="${x[1]}" target=_blank>${esc(x[0])}</a>`).join("")}</details>${at}`;
+ return(l.length?`<a ${col} href="${l[0][1]}" target=_blank>${t}</a>`:`<span ${col}>${t}</span>`)+at}
+function week(){const w=WK.weeks[wi],tk=key(kst(new Date())),cl=d=>d==tk?" class=td":"";
+ document.getElementById("wk").innerHTML=`<div class=wh><h2>주간 할 일</h2>${["지난주","이번 주","다음 주"].map((n,i)=>`<button class="${i==wi?"on":""}" onclick="wi=${i};week()">${n}</button>`).join("")}<span>${WK.built}</span></div><div class=ws><table><tr><th>할 일</th>${w.days.map((d,i)=>`<th${cl(d)}>${"일월화수목금토"[i]} ${+d.slice(5,7)}/${+d.slice(8)}</th>`).join("")}</tr><tr><th>시장 일정</th>${w.market.map((m,i)=>`<td${cl(w.days[i])}>${m.map(e=>`<div style="color:${STY[e[0]][0]}">${esc(e[1])}</div>`).join("")}</td>`).join("")}</tr>${w.tasks.map(t=>`<tr><th><span class=hm>${t.hm}</span>${t.name}</th>${t.cells.map((c,i)=>`<td${cl(w.days[i])}>${wcell(c)}</td>`).join("")}</tr>`).join("")}</table></div>`}
 </script></body></html>

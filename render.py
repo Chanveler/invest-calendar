@@ -24,7 +24,7 @@ CW = W // 7
 
 def short(e):
     t = e["title"].replace("(예상) ", "")
-    for a, b in ((" 잠정실적", " 잠정"), ("콥데이 · ", ""), (" 실적발표", " 실적"), (" 기업설명회(IR)", " IR"), (" 금리 결정", ""),
+    for a, b in ((" 잠정실적", " 잠정"), ("콥데이 · ", ""), (" 실적발표", " 실적"), (" 기업설명회(IR)", " IR"), (" 금리 결정", ""), ("국내 증시 휴장", "휴장"), ("12월 결산 배당락일", "배당락일"),
                  ("한국은행 금통위", "금통위"), ("한국은행 금융안정회의(금리 결정 없음)", "금융안정회의"),
                  ("한국 수출입동향(전월)", "수출입동향"), ("FOMC 전략 회의(금리 결정 없음)", "FOMC 전략회의")):
         t = t.replace(a, b)
@@ -103,5 +103,5 @@ if __name__ == "__main__":
         sys.path.insert(0, BASE)
         from discord_post import GUIDE, CH
         mid = open(os.path.join(BASE, "data", "discord_top_msg.txt")).read().strip()
-        api("PATCH", f"/channels/{CH}/messages/{mid}", {"content": GUIDE, "flags": 4, "attachments": []}, ps)
+        api("PATCH", f"/channels/{CH}/messages/{mid}", {"content": GUIDE, "flags": 4, "attachments": []}, [os.path.join(OUT, "week.png")] * os.path.exists(os.path.join(OUT, "week.png")) + ps)
         print("디스코드 맨 위 메시지 갱신")
