@@ -242,6 +242,7 @@ def top_images():
 
 
 def push_top():
+    sys.path.insert(0, BASE)                  # ~/.hermes/scripts에도 같은 이름 파일이 있음
     from discord_post import GUIDE
     mid = open(os.path.join(BASE, "data/discord_top_msg.txt")).read().strip()
     D.api("PATCH", f"/channels/{CH}/messages/{mid}", {"content": GUIDE, "flags": 4, "attachments": []}, top_images())
@@ -256,8 +257,12 @@ if __name__ == "__main__":
         sys.exit(0)
     ch = make()
     if "--live" in sys.argv:
+        flag = os.path.join(BASE, "data/.week_pending")      # 실패하면 남아 다음 회차에 다시 시도
         if ch:
+            open(flag, "w").close()
+        if os.path.exists(flag):
             push_top()
+            os.remove(flag)
             subprocess.run(["git", "add", "docs/week.json", "docs/img/week.png", "docs/calendar.html"], check=True)
             subprocess.run(["git", "commit", "-qm", "주간 표 " + TS(), "--", "docs/week.json", "docs/img/week.png", "docs/calendar.html"])
         if subprocess.run(["git", "log", "origin/main..HEAD", "--oneline"], capture_output=True, text=True).stdout.strip():

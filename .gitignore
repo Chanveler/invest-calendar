@@ -2,3 +2,4 @@ data/dart/
 data/dart_listed.json
 __pycache__/
 data/.week.lock
+data/.week_pending
